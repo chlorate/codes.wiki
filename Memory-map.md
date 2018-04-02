@@ -27,6 +27,14 @@ Specifies which music plays when a stage is loaded. Does not change when the mus
 
 All other values seem to play no music (but largely untested).
 
+### Tanks
+
+* `80510669` - Number of E-tanks (8 bits)
+* `8051066A` - Number of M-tanks (8 bits)
+* `8051066B` - Number of W-tanks (8 bits)
+
+Setting any of these above 9 causes the menu to draw the background in the spot where the ones digit should be.
+
 ### `80535A7E` - Available weapons (16 bits)
 
 Bit field which determines which weapons are able to be used.
