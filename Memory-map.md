@@ -55,3 +55,7 @@ Bit field which determines which weapons are able to be used.
 | `0800` | Mirror Buster   |
 | `1000` | Screw Crusher   |
 | `2000` | Ballade Cracker |
+
+### `805C5728` - Time Attack time (32 bits)
+
+In number of frames.
