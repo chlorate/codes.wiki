@@ -1,3 +1,30 @@
+## Mega Man 9
+
+### `80319E0A` - Classic Controller inputs (16 bits)
+
+Bit field which indicates which controller buttons are currently pressed.
+
+Related: [Classic Controller on WiiBrew](https://wiibrew.org/wiki/Wiimote/Extension_Controllers/Classic_Controller)
+
+| Bit    | Button            |
+| ------ | ----------------- |
+| `0001` | Up                |
+| `0002` | Left              |
+| `0004` | ZR                |
+| `0008` | X                 |
+| `0010` | A                 |
+| `0020` | Y                 |
+| `0040` | B                 |
+| `0080` | ZL                |
+| `0100` | Unused (always 0) |
+| `0200` | R                 |
+| `0400` | +                 |
+| `0800` | Home              |
+| `1000` | -                 |
+| `2000` | L                 |
+| `4000` | Down              |
+| `8000` | Right             |
+
 ## Mega Man 10
 
 ### `805102EF` - Initial stage music ID (8 bits)
@@ -29,9 +56,9 @@ All other values seem to play no music (but largely untested).
 
 ### Tanks
 
-* `80510669` - Number of E-tanks (8 bits)
-* `8051066A` - Number of M-tanks (8 bits)
-* `8051066B` - Number of W-tanks (8 bits)
+- `80510669` - Number of E-tanks (8 bits)
+- `8051066A` - Number of M-tanks (8 bits)
+- `8051066B` - Number of W-tanks (8 bits)
 
 Setting any of these above 9 causes the menu to draw the background in the spot where the ones digit should be.
 
