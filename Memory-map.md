@@ -25,6 +25,14 @@ Related: [Classic Controller on WiiBrew](https://wiibrew.org/wiki/Wiimote/Extens
 | `4000` | Down              |
 | `8000` | Right             |
 
+### `80313FE4` - Lives (8 bits)
+
+Max: `0x09`. Setting this above 9 replaces the ones digit with other menu graphics.
+
+### `80313F4F` - Life energy (8 bits)
+
+Max: `0x1C`. Setting to 0 partially does the death animation: music stops, gameplay freezes for a few frames, can't access menu, but you still have control. Touching an enemy kills you and then you respawn like normal.
+
 ## Mega Man 10
 
 ### `805102EF` - Initial stage music ID (8 bits)
