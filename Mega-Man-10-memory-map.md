@@ -1,0 +1,59 @@
+## `805102EF` - Initial stage music ID (8 bits)
+
+Specifies which music plays when a stage is loaded. Does not change when the music changes during the stage, so this can be used to detect which stage is being played. If you set a code to change this, sometimes it won't actually change the music for some reason.
+
+| Value     | Music                       |
+| --------- | --------------------------- |
+| `01`      | Blade Man                   |
+| `02`      | Pump Man                    |
+| `03`      | Chill Man                   |
+| `04`      | Commando Man                |
+| `05`      | Sheep Man                   |
+| `06`      | Strike Man                  |
+| `07`      | Nitro Man                   |
+| `08`      | Solar Man                   |
+| `09`      | Wily Castle 1 (Silent Rain) |
+| `0A`      | Wily Castle 2               |
+| `0B`      | Wily Castle 3               |
+| `0C`      | Wily Castle 4               |
+| `0D`      | Wily Castle 5               |
+| `0E`      | Special Stage 1             |
+| `0F`      | Special Stage 2             |
+| `10`      | Special Stage 3             |
+| `11`      | Endless Attack              |
+| `12`-`13` | Challenges                  |
+
+All other values seem to play no music (but largely untested).
+
+## Tanks
+
+- `80510669` - Number of E-tanks (8 bits)
+- `8051066A` - Number of M-tanks (8 bits)
+- `8051066B` - Number of W-tanks (8 bits)
+
+Setting any of these above 9 causes the menu to draw the background in the spot where the ones digit should be.
+
+## `80535A7E` - Unlocked weapons (16 bits)
+
+Bit field which determines which weapons are able to be used.
+
+| Bit    | Weapon          |
+| ------ | --------------- |
+| `0001` | Mega Buster     |
+| `0002` | Triple Blade    |
+| `0004` | Water Shield    |
+| `0008` | Commando Bomb   |
+| `0010` | Chill Spike     |
+| `0020` | Thunder Wool    |
+| `0040` | Rebound Striker |
+| `0080` | Wheel Cutter    |
+| `0100` | Solar Blaze     |
+| `0200` | Rush Coil       |
+| `0400` | Rush Jet        |
+| `0800` | Mirror Buster   |
+| `1000` | Screw Crusher   |
+| `2000` | Ballade Cracker |
+
+## `805C5728` - Time Attack time (32 bits)
+
+In number of frames.
