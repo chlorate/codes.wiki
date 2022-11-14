@@ -1,5 +1,9 @@
 To use these codes with Dolphin, you will need to copy and paste each code one by one into Dolphin's Cheats Manager.
 
+## Version
+
+These instructors were last updated in November 2022 for Dolphin version 5.0-17842.
+
 ## Cheats Manager
 
 These instructions need to be repeated for each game you want to use codes for.
