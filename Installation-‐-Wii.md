@@ -1,6 +1,6 @@
-## Wii
-
 In order to use these codes on console, your Wii needs to be homebrewed. USB Loader GX supports running WiiWare games with Gecko codes.
+
+## USB Loader GX
 
 1. Install the Homebrew Channel. [See wii.guide for instructions.](https://wii.guide/get-started)
 
